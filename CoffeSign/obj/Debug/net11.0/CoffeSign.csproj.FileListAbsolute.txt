@@ -1,0 +1,16 @@
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\bin\Debug\net11.0\CoffeSign.exe
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\bin\Debug\net11.0\CoffeSign.deps.json
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\bin\Debug\net11.0\CoffeSign.runtimeconfig.json
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\bin\Debug\net11.0\CoffeSign.runtimeconfig.dev.json
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\bin\Debug\net11.0\CoffeSign.dll
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\bin\Debug\net11.0\CoffeSign.pdb
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.AssemblyInfoInputs.cache
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.AssemblyInfo.cs
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.csproj.CoreCompileInputs.cache
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.dll
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\refint\CoffeSign.dll
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.pdb
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.genruntimeconfig.cache
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\ref\CoffeSign.dll
+C:\Users\artem\RiderProjects\CoffeSign\CoffeSign\obj\Debug\net11.0\CoffeSign.csproj.Up2Date
